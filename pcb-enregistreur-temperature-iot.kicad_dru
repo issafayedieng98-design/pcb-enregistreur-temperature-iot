@@ -1,0 +1,29 @@
+(version 1)
+
+(rule "Vias: largueur anneau"
+	(constraint annular_width (min 0.075mm))
+	(condition "A.Type == 'Via'"))
+
+(rule "Vias: diamètre minimal"
+	(constraint hole_size (min 0.2mm))
+	(condition "A.Type == 'Via'"))
+
+(rule "USB-C: largeur anneau"
+	(constraint annular_width (min 0.1mm))
+	(condition "A.memberOfFootprint('pcb-enregistreur-temperature-iot:HOOYA_USB_306F')"))
+
+(rule "USB-C: distance Cu netclass Power"
+	(constraint clearance (min 0.1mm))
+	(condition "A.memberOfFootprint('pcb-enregistreur-temperature-iot:HOOYA_USB_306F') && B.NetClass == 'Power'"))
+
+(rule "USB-C: trou à Cu (2x THT)"
+	(constraint hole_clearance (min 0.26mm))
+	(condition "A.memberOfFootprint('pcb-enregistreur-temperature-iot:HOOYA_USB_306F') && A.Pad_Type == 'Through-hole' && B.memberOfFootprint('pcb-enregistreur-temperature-iot:HOOYA_USB_306F') && B.Pad_Type == 'Through-hole'"))
+
+(rule "USB-C: trou à Cu (THT vs Mech)"
+	(constraint hole_clearance (min 0.15mm))
+	(condition "A.memberOfFootprint('pcb-enregistreur-temperature-iot:HOOYA_USB_306F') && A.Pad_Type == 'Through-hole' && B.memberOfFootprint('pcb-enregistreur-temperature-iot:HOOYA_USB_306F') && B.Pad_Type == 'NPTH, mechanical'"))
+
+(rule "USB-C: trou mech à bord"
+	(constraint edge_clearance (min 0.15mm))
+	(condition "A.memberOfFootprint('pcb-enregistreur-temperature-iot:HOOYA_USB_306F') && A.Pad_Type == 'Through-hole' && B.memberOfFootprint('pcb-enregistreur-temperature-iot:HOOYA_USB_306F') && B.Pad_Type == 'NPTH, mechanical'"))
