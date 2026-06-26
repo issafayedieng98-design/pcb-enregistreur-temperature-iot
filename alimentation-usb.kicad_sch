@@ -1693,7 +1693,7 @@
 				)
 			)
 		)
-		(symbol "pcb-enregistreur-temperature-iot:HOOYA_USB_306F"
+		(symbol "enregistreur-temperature-iot:HOOYA_USB_306F"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1713,7 +1713,7 @@
 					)
 				)
 			)
-			(property "Footprint" "pcb-enregistreur-temperature-iot:HOOYA_USB_306F"
+			(property "Footprint" "enregistreur-temperature-iot:HOOYA_USB_306F"
 				(at -0.254 -37.338 0)
 				(effects
 					(font
@@ -2394,7 +2394,7 @@
 				)
 			)
 		)
-		(symbol "pcb-enregistreur-temperature-iot:LESD5D5.0CT1G"
+		(symbol "enregistreur-temperature-iot:LESD5D5.0CT1G"
 			(pin_numbers hide)
 			(pin_names
 				(offset 1.016) hide)
@@ -2417,7 +2417,7 @@
 					)
 				)
 			)
-			(property "Footprint" "pcb-enregistreur-temperature-iot:D_SOD-523_non-pol"
+			(property "Footprint" "enregistreur-temperature-iot:D_SOD-523_non-pol"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2551,7 +2551,7 @@
 				)
 			)
 		)
-		(symbol "pcb-enregistreur-temperature-iot:SGM2212-3.3XKC3G"
+		(symbol "enregistreur-temperature-iot:SGM2212-3.3XKC3G"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3978,7 +3978,7 @@
 		(uuid "c458a503-3168-4568-8dbc-bc13bc3a151e")
 	)
 	(symbol
-		(lib_id "pcb-enregistreur-temperature-iot:HOOYA_USB_306F")
+		(lib_id "enregistreur-temperature-iot:HOOYA_USB_306F")
 		(at 57.15 60.96 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4002,7 +4002,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pcb-enregistreur-temperature-iot:HOOYA_USB_306F"
+		(property "Footprint" "enregistreur-temperature-iot:HOOYA_USB_306F"
 			(at 56.896 98.298 0)
 			(effects
 				(font
@@ -4105,7 +4105,7 @@
 			(uuid "3b09f007-475e-4fc1-90a2-7cde2a41e6c1")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "J201")
 					(unit 1)
@@ -4175,7 +4175,7 @@
 			(uuid "2afc7f3a-3c09-4e43-a3b8-99ca743eaf40")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "D204")
 					(unit 1)
@@ -4245,7 +4245,7 @@
 			(uuid "26a4ebfa-84d2-426c-8252-44c8276ede74")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "R201")
 					(unit 1)
@@ -4311,7 +4311,7 @@
 			(uuid "b76c11ad-94e2-438f-8202-40dce9b251a6")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0219")
 					(unit 1)
@@ -4377,7 +4377,7 @@
 			(uuid "f7a24946-add3-4b7a-8b73-99e1c7ae59b6")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0202")
 					(unit 1)
@@ -4447,7 +4447,7 @@
 			(uuid "d3eac627-0681-44be-9723-71d14f08c611")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "C201")
 					(unit 1)
@@ -4513,7 +4513,7 @@
 			(uuid "69152009-20b0-4e6d-8326-00e30b43fad4")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0225")
 					(unit 1)
@@ -4522,7 +4522,7 @@
 		)
 	)
 	(symbol
-		(lib_id "pcb-enregistreur-temperature-iot:LESD5D5.0CT1G")
+		(lib_id "enregistreur-temperature-iot:LESD5D5.0CT1G")
 		(at 99.06 71.12 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4549,7 +4549,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "pcb-enregistreur-temperature-iot:D_SOD-523_non-pol"
+		(property "Footprint" "enregistreur-temperature-iot:D_SOD-523_non-pol"
 			(at 99.06 71.12 0)
 			(effects
 				(font
@@ -4583,7 +4583,7 @@
 			(uuid "949586c5-148b-4cab-81fb-e9d105ae1e2e")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "D202")
 					(unit 1)
@@ -4649,7 +4649,7 @@
 			(uuid "c764d81f-4057-4dd1-9bdf-3132414d8fe6")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0227")
 					(unit 1)
@@ -4716,7 +4716,7 @@
 			(uuid "f605ccad-d7b7-4ef8-9b8c-7ffd67184821")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#FLG0201")
 					(unit 1)
@@ -4782,7 +4782,7 @@
 			(uuid "512bd902-cd25-4fdc-84cd-05160130c4d4")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0215")
 					(unit 1)
@@ -4848,7 +4848,7 @@
 			(uuid "e1a57d0e-54b5-4f85-a5a3-4ac7eafa2264")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0210")
 					(unit 1)
@@ -4914,7 +4914,7 @@
 			(uuid "5523b59a-1d98-480f-9c93-f6e363fbb2bf")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0212")
 					(unit 1)
@@ -4984,7 +4984,7 @@
 			(uuid "5117a9d4-6518-4ed9-b67a-8551a18aad31")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "C204")
 					(unit 1)
@@ -5050,7 +5050,7 @@
 			(uuid "85499a56-3812-43e3-9a42-b6767a604280")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0217")
 					(unit 1)
@@ -5059,7 +5059,7 @@
 		)
 	)
 	(symbol
-		(lib_id "pcb-enregistreur-temperature-iot:LESD5D5.0CT1G")
+		(lib_id "enregistreur-temperature-iot:LESD5D5.0CT1G")
 		(at 105.41 71.12 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5085,7 +5085,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "pcb-enregistreur-temperature-iot:D_SOD-523_non-pol"
+		(property "Footprint" "enregistreur-temperature-iot:D_SOD-523_non-pol"
 			(at 105.41 71.12 0)
 			(effects
 				(font
@@ -5119,7 +5119,7 @@
 			(uuid "9af92831-645a-4739-8586-ac0373fdb70d")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "D203")
 					(unit 1)
@@ -5186,7 +5186,7 @@
 			(uuid "fd4857ef-a79f-45b0-87bf-737aea1f6174")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "TP207")
 					(unit 1)
@@ -5253,7 +5253,7 @@
 			(uuid "b0fd7103-c13e-48ed-826b-77db641cbb55")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "TP201")
 					(unit 1)
@@ -5319,7 +5319,7 @@
 			(uuid "a1c7f601-53bf-4c0c-8a17-4e0378705cd4")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0218")
 					(unit 1)
@@ -5389,7 +5389,7 @@
 			(uuid "ec2fa2d8-1864-4dbc-8871-dde10e493ff0")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "C203")
 					(unit 1)
@@ -5459,7 +5459,7 @@
 			(uuid "9a81a905-d0c1-4aa6-b058-73042569b4de")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "R204")
 					(unit 1)
@@ -5525,7 +5525,7 @@
 			(uuid "eb62ddcf-82ee-4c0e-a456-5e512a59a2de")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0220")
 					(unit 1)
@@ -5591,7 +5591,7 @@
 			(uuid "c90f51b7-5517-4632-9035-3a9d28388eae")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0222")
 					(unit 1)
@@ -5600,7 +5600,7 @@
 		)
 	)
 	(symbol
-		(lib_id "pcb-enregistreur-temperature-iot:LESD5D5.0CT1G")
+		(lib_id "enregistreur-temperature-iot:LESD5D5.0CT1G")
 		(at 87.63 43.18 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5627,7 +5627,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "pcb-enregistreur-temperature-iot:D_SOD-523_non-pol"
+		(property "Footprint" "enregistreur-temperature-iot:D_SOD-523_non-pol"
 			(at 87.63 43.18 0)
 			(effects
 				(font
@@ -5661,7 +5661,7 @@
 			(uuid "5c005426-af69-47c2-a76c-caf80d2af671")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "D201")
 					(unit 1)
@@ -5811,7 +5811,7 @@
 			(uuid "9d6a9185-812d-4a71-a465-d2f385cb1aa6")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "U202")
 					(unit 1)
@@ -5881,7 +5881,7 @@
 			(uuid "429cdeaf-e4aa-46b6-974a-4828bcdbfc1f")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "R202")
 					(unit 1)
@@ -5947,7 +5947,7 @@
 			(uuid "b7a1ae0a-229b-48e2-a676-11fb038043c0")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0214")
 					(unit 1)
@@ -6017,7 +6017,7 @@
 			(uuid "6d32110f-48d1-4554-99ae-62410ec6ecf4")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "C206")
 					(unit 1)
@@ -6083,7 +6083,7 @@
 			(uuid "0581cb45-8d3e-4c03-ab0f-2d9190754f38")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0203")
 					(unit 1)
@@ -6149,7 +6149,7 @@
 			(uuid "cb8d8d28-875d-4567-b4ee-9a1cb8b33d3a")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0207")
 					(unit 1)
@@ -6215,7 +6215,7 @@
 			(uuid "cadd6335-d9b9-4e71-a34d-57d74a64a4b9")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0206")
 					(unit 1)
@@ -6281,7 +6281,7 @@
 			(uuid "2a4301eb-3e8e-4289-b812-42220beb8b3a")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0228")
 					(unit 1)
@@ -6347,7 +6347,7 @@
 			(uuid "92f16efa-7746-40d4-9625-7baf64182d75")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0201")
 					(unit 1)
@@ -6413,7 +6413,7 @@
 			(uuid "1285719a-4bce-4eb2-89fc-8b9224e888ef")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0208")
 					(unit 1)
@@ -6422,7 +6422,7 @@
 		)
 	)
 	(symbol
-		(lib_id "pcb-enregistreur-temperature-iot:SGM2212-3.3XKC3G")
+		(lib_id "enregistreur-temperature-iot:SGM2212-3.3XKC3G")
 		(at 196.85 66.04 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6487,7 +6487,7 @@
 			(uuid "9beef1ee-9b54-4f2a-951a-9aab739e37ce")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "U201")
 					(unit 1)
@@ -6554,7 +6554,7 @@
 			(uuid "47502060-1968-4e8f-a7cf-1f87fd0f2e2e")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "TP203")
 					(unit 1)
@@ -6620,7 +6620,7 @@
 			(uuid "c25d2b6f-b379-40ec-9325-2ae0e190d20f")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0223")
 					(unit 1)
@@ -6686,7 +6686,7 @@
 			(uuid "1dbb8467-7a13-471d-8de0-8d62b65333c0")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0211")
 					(unit 1)
@@ -6752,7 +6752,7 @@
 			(uuid "cf800c7b-10f1-40df-ac3d-ccfa4ea1792e")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0204")
 					(unit 1)
@@ -6822,7 +6822,7 @@
 			(uuid "5d103a06-8329-44b1-a8a0-db8f5412bba2")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "C205")
 					(unit 1)
@@ -6889,7 +6889,7 @@
 			(uuid "46fd178f-52fc-4c09-9970-607e46fdf188")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "TP202")
 					(unit 1)
@@ -6955,7 +6955,7 @@
 			(uuid "d6900cde-dfca-4b02-a2ec-9ec8e6f948cb")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#FLG0202")
 					(unit 1)
@@ -7025,7 +7025,7 @@
 			(uuid "5ecb342b-3d2a-4ee8-bf68-619bc4a68ba2")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "R203")
 					(unit 1)
@@ -7091,7 +7091,7 @@
 			(uuid "e4cce357-05e9-46f1-bb54-1d9b7b2a31f0")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0221")
 					(unit 1)
@@ -7157,7 +7157,7 @@
 			(uuid "3879a2a3-6714-4138-bdfc-4931b18da23c")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0216")
 					(unit 1)
@@ -7227,7 +7227,7 @@
 			(uuid "e6d76c4e-0084-4d54-aef2-95a0bd63ee95")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "R206")
 					(unit 1)
@@ -7295,7 +7295,7 @@
 			(uuid "12c0af2b-2c51-4936-8c2b-2f447333077f")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "TP204")
 					(unit 1)
@@ -7365,7 +7365,7 @@
 			(uuid "777cf79e-4cd7-4b89-b94e-968252cac63d")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "R205")
 					(unit 1)
@@ -7431,7 +7431,7 @@
 			(uuid "406517a8-d45b-4269-88ca-785f1f9926c0")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0226")
 					(unit 1)
@@ -7497,7 +7497,7 @@
 			(uuid "19c1c349-d585-4d58-8a5c-51389e20aa46")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0224")
 					(unit 1)
@@ -7565,7 +7565,7 @@
 			(uuid "be537eee-bf3a-42f0-8450-802d2ac69a31")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "TP205")
 					(unit 1)
@@ -7631,7 +7631,7 @@
 			(uuid "75f03721-0310-4ee7-ab0f-3f12f88cc6e9")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0205")
 					(unit 1)
@@ -7697,7 +7697,7 @@
 			(uuid "412ee7ea-7ed6-457c-b47e-2b313b883a71")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0229")
 					(unit 1)
@@ -7762,7 +7762,7 @@
 			(uuid "94824cdd-1e53-486f-a474-f2ead073010a")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "J202")
 					(unit 1)
@@ -7828,7 +7828,7 @@
 			(uuid "4066d718-c4d0-43b2-8788-7764e9dc4e1c")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0209")
 					(unit 1)
@@ -7894,7 +7894,7 @@
 			(uuid "7f871464-f91b-4db6-b54c-85fca8ae73a8")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "#PWR0213")
 					(unit 1)
@@ -7964,7 +7964,7 @@
 			(uuid "5b9355db-018a-4da4-80a7-8dfaf0a4474a")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "C202")
 					(unit 1)
@@ -8032,7 +8032,7 @@
 			(uuid "528f7e65-e288-40a6-a68c-4f36218781e9")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614/0ab82e09-61b1-433a-bc22-62c7549b6c9e"
 					(reference "TP206")
 					(unit 1)

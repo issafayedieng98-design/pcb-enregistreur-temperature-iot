@@ -450,14 +450,14 @@
   },
   "libraries": {
     "pinned_footprint_libs": [
-      "pcb-enregistreur-temperature-iot"
+      "enregistreur-temperature-iot"
     ],
     "pinned_symbol_libs": [
-      "pcb-enregistreur-temperature-iot"
+      "enregistreur-temperature-iot"
     ]
   },
   "meta": {
-    "filename": "pcb-enregistreur-temperature-iot.kicad_pro",
+    "filename": "enregistreur-temperature-iot.kicad_pro",
     "version": 1
   },
   "net_settings": {

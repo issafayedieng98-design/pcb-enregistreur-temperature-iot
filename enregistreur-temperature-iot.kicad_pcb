@@ -282,7 +282,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/0ab82e09-61b1-433a-bc22-62c7549b6c9e/b4e0f4af-d5fc-4faa-91d2-96023ec0a411")
 		(sheetname "USB + Power Supply")
-		(sheetfile "usb_power_supply.kicad_sch")
+		(sheetfile "alimentation-usb.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.153641 0.38)
@@ -492,7 +492,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/dab7cd41-1874-4413-9892-b5d7fb28604f/b47c3b46-c623-498b-a40b-5ac156804658")
 		(sheetname "SD + Sensor")
-		(sheetfile "sd_sensor.kicad_sch")
+		(sheetfile "capteur-stockage.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.153641 -0.38)
@@ -702,7 +702,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/c01c0ed9-a3b1-45e9-a6fb-363d64472082/c621b943-4c68-4f7f-891b-d897175d0a1a")
 		(sheetname "MCU")
-		(sheetfile "mcu.kicad_sch")
+		(sheetfile "microcontroleur.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.153641 -0.38)
@@ -912,7 +912,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/c01c0ed9-a3b1-45e9-a6fb-363d64472082/df838f49-afc7-404e-9351-cf3208dc60ea")
 		(sheetname "MCU")
-		(sheetfile "mcu.kicad_sch")
+		(sheetfile "microcontroleur.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.153641 0.38)
@@ -1122,7 +1122,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/0ab82e09-61b1-433a-bc22-62c7549b6c9e/ba6f8a0a-63eb-4a77-b7d6-726163c015b4")
 		(sheetname "USB + Power Supply")
-		(sheetfile "usb_power_supply.kicad_sch")
+		(sheetfile "alimentation-usb.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.153641 0.38)
@@ -1332,7 +1332,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/c01c0ed9-a3b1-45e9-a6fb-363d64472082/d884f3a1-cdce-45a6-97be-2836bbd76da4")
 		(sheetname "MCU")
-		(sheetfile "mcu.kicad_sch")
+		(sheetfile "microcontroleur.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0.8 -0.735)
@@ -1564,7 +1564,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/c01c0ed9-a3b1-45e9-a6fb-363d64472082/3d4e4984-4d21-4e17-820e-9d33f0ad5c80")
 		(sheetname "MCU")
-		(sheetfile "mcu.kicad_sch")
+		(sheetfile "microcontroleur.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.107836 -0.36)
@@ -1774,7 +1774,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/0ab82e09-61b1-433a-bc22-62c7549b6c9e/40321f9e-eace-471e-ad5e-00038455e83b")
 		(sheetname "USB + Power Supply")
-		(sheetfile "usb_power_supply.kicad_sch")
+		(sheetfile "alimentation-usb.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.107836 0.36)
@@ -1984,7 +1984,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/dab7cd41-1874-4413-9892-b5d7fb28604f/d9c1aa45-8485-475e-a872-3ba0e61c4c1f")
 		(sheetname "SD + Sensor")
-		(sheetfile "sd_sensor.kicad_sch")
+		(sheetfile "capteur-stockage.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.107836 0.36)
@@ -2194,7 +2194,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/c01c0ed9-a3b1-45e9-a6fb-363d64472082/d3a11fa0-54e4-43bf-8a0c-e190b3230e30")
 		(sheetname "MCU")
-		(sheetfile "mcu.kicad_sch")
+		(sheetfile "microcontroleur.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.107836 -0.36)
@@ -2404,7 +2404,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/0ab82e09-61b1-433a-bc22-62c7549b6c9e/5a193361-20c7-4db6-9fc1-4113c2be5f4a")
 		(sheetname "USB + Power Supply")
-		(sheetfile "usb_power_supply.kicad_sch")
+		(sheetfile "alimentation-usb.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.153641 -0.38)
@@ -2547,7 +2547,7 @@
 			)
 		)
 	)
-	(footprint "pcb-enregistreur-temperature-iot:logo"
+	(footprint "enregistreur-temperature-iot:logo"
 		(layer "F.Cu")
 		(uuid "474219b3-b984-43da-8a68-f74ab1d69e96")
 		(at 118.9 80.65)
@@ -2575,7 +2575,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pcb-enregistreur-temperature-iot:logo"
+		(property "Footprint" "enregistreur-temperature-iot:logo"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3004,7 +3004,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/c01c0ed9-a3b1-45e9-a6fb-363d64472082/39d2bc60-bc28-4540-be37-b2dd1d8668f8")
 		(sheetname "MCU")
-		(sheetfile "mcu.kicad_sch")
+		(sheetfile "microcontroleur.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.153641 0.38)
@@ -3214,7 +3214,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/dab7cd41-1874-4413-9892-b5d7fb28604f/40f913a1-32f9-4df4-83e5-922892be9209")
 		(sheetname "SD + Sensor")
-		(sheetfile "sd_sensor.kicad_sch")
+		(sheetfile "capteur-stockage.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.107836 0.36)
@@ -3424,7 +3424,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/c01c0ed9-a3b1-45e9-a6fb-363d64472082/cc8fad3b-c9ed-4b29-917b-1f62aa356be8")
 		(sheetname "MCU")
-		(sheetfile "mcu.kicad_sch")
+		(sheetfile "microcontroleur.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.153641 0.38)
@@ -3634,7 +3634,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/dab7cd41-1874-4413-9892-b5d7fb28604f/e3a431a6-72f3-41e9-9460-4bef02901c6d")
 		(sheetname "SD + Sensor")
-		(sheetfile "sd_sensor.kicad_sch")
+		(sheetfile "capteur-stockage.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.153641 0.38)
@@ -3843,7 +3843,7 @@
 		)
 		(path "/c01c0ed9-a3b1-45e9-a6fb-363d64472082/bcd6b211-99bf-4341-842b-56d00d5c3c29")
 		(sheetname "MCU")
-		(sheetfile "mcu.kicad_sch")
+		(sheetfile "microcontroleur.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0 1.56)
@@ -4107,7 +4107,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/c01c0ed9-a3b1-45e9-a6fb-363d64472082/4f11bb90-8c9d-4b5a-8f48-fb8dd828f553")
 		(sheetname "MCU")
-		(sheetfile "mcu.kicad_sch")
+		(sheetfile "microcontroleur.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.107836 -0.36)
@@ -4316,7 +4316,7 @@
 		)
 		(path "/c01c0ed9-a3b1-45e9-a6fb-363d64472082/6c82db13-ae91-4f43-bd62-d4e548eb19d4")
 		(sheetname "MCU")
-		(sheetfile "mcu.kicad_sch")
+		(sheetfile "microcontroleur.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0 1.56)
@@ -4580,7 +4580,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/dab7cd41-1874-4413-9892-b5d7fb28604f/5b8495a2-13c2-4762-b4c5-eb54f1279dcd")
 		(sheetname "SD + Sensor")
-		(sheetfile "sd_sensor.kicad_sch")
+		(sheetfile "capteur-stockage.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.153641 0.38)
@@ -4792,7 +4792,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/45ffad66-1523-48d1-82a7-114d4cbdac4e")
 		(sheetname "Racine")
-		(sheetfile "pcb-enregistreur-temperature-iot.kicad_sch")
+		(sheetfile "enregistreur-temperature-iot.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(fp_circle
 			(center 0 0)
@@ -4902,7 +4902,7 @@
 		(property ki_fp_filters "QFN*1EP*5x5mm*P0.5mm*")
 		(path "/0ab82e09-61b1-433a-bc22-62c7549b6c9e/64b542c4-ed88-4c52-8404-d1f730506955")
 		(sheetname "USB + Power Supply")
-		(sheetfile "usb_power_supply.kicad_sch")
+		(sheetfile "alimentation-usb.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 2.61 2.61)
@@ -5463,7 +5463,7 @@
 			)
 		)
 	)
-	(footprint "pcb-enregistreur-temperature-iot:TE_FSM4JSMATR"
+	(footprint "enregistreur-temperature-iot:TE_FSM4JSMATR"
 		(layer "F.Cu")
 		(uuid "69f60110-b06b-43e2-80d7-c9c999667b1e")
 		(at 131.5 115.3 -90)
@@ -5493,7 +5493,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pcb-enregistreur-temperature-iot:TE_FSM4JSMATR"
+		(property "Footprint" "enregistreur-temperature-iot:TE_FSM4JSMATR"
 			(at 0 0 -90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5532,7 +5532,7 @@
 		(property ki_fp_filters "SW*MEC*5G*")
 		(path "/c01c0ed9-a3b1-45e9-a6fb-363d64472082/a4377acb-2c46-4395-ab86-8af55106f01a")
 		(sheetname "MCU")
-		(sheetfile "mcu.kicad_sch")
+		(sheetfile "microcontroleur.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -3 3)
@@ -5753,7 +5753,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/0c800360-e600-4649-a629-3f096acb7749")
 		(sheetname "Racine")
-		(sheetfile "pcb-enregistreur-temperature-iot.kicad_sch")
+		(sheetfile "enregistreur-temperature-iot.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(fp_circle
 			(center 0 0)
@@ -5863,7 +5863,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/c01c0ed9-a3b1-45e9-a6fb-363d64472082/511459c7-6329-4c1f-8609-8e43cca2f191")
 		(sheetname "MCU")
-		(sheetfile "mcu.kicad_sch")
+		(sheetfile "microcontroleur.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.153641 0.38)
@@ -6006,7 +6006,7 @@
 			)
 		)
 	)
-	(footprint "pcb-enregistreur-temperature-iot:TE_FSM4JSMATR"
+	(footprint "enregistreur-temperature-iot:TE_FSM4JSMATR"
 		(layer "F.Cu")
 		(uuid "6cee0dd7-9a25-4a6c-aade-5c0842cb3b2f")
 		(at 119 115.3 -90)
@@ -6036,7 +6036,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pcb-enregistreur-temperature-iot:TE_FSM4JSMATR"
+		(property "Footprint" "enregistreur-temperature-iot:TE_FSM4JSMATR"
 			(at 0 0 -90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6075,7 +6075,7 @@
 		(property ki_fp_filters "SW*MEC*5G*")
 		(path "/c01c0ed9-a3b1-45e9-a6fb-363d64472082/fb89b213-d631-4ca4-8b0e-0d55ed1aa69f")
 		(sheetname "MCU")
-		(sheetfile "mcu.kicad_sch")
+		(sheetfile "microcontroleur.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -3 3)
@@ -6294,7 +6294,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/0ab82e09-61b1-433a-bc22-62c7549b6c9e/6de8a257-ff28-48b5-b003-804315b56d20")
 		(sheetname "USB + Power Supply")
-		(sheetfile "usb_power_supply.kicad_sch")
+		(sheetfile "alimentation-usb.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.153641 0.38)
@@ -6504,7 +6504,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/c01c0ed9-a3b1-45e9-a6fb-363d64472082/8318deb8-0822-4e44-9c61-700460303606")
 		(sheetname "MCU")
-		(sheetfile "mcu.kicad_sch")
+		(sheetfile "microcontroleur.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.153641 0.38)
@@ -6716,7 +6716,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/2f2b7726-0f79-457d-8912-8d82b3036289")
 		(sheetname "Racine")
-		(sheetfile "pcb-enregistreur-temperature-iot.kicad_sch")
+		(sheetfile "enregistreur-temperature-iot.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(fp_circle
 			(center 0 0)
@@ -6825,7 +6825,7 @@
 		)
 		(path "/0ab82e09-61b1-433a-bc22-62c7549b6c9e/864fb287-ce1d-4a5b-8b1c-7e350b67c30f")
 		(sheetname "USB + Power Supply")
-		(sheetfile "usb_power_supply.kicad_sch")
+		(sheetfile "alimentation-usb.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 1.91 -3.41)
@@ -7099,7 +7099,7 @@
 		(property ki_fp_filters "SOT?563*")
 		(path "/dab7cd41-1874-4413-9892-b5d7fb28604f/a038b050-e1e6-42fe-a99b-cf2fa8b10515")
 		(sheetname "SD + Sensor")
-		(sheetfile "sd_sensor.kicad_sch")
+		(sheetfile "capteur-stockage.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0.65 -0.9)
@@ -7373,7 +7373,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/c01c0ed9-a3b1-45e9-a6fb-363d64472082/662c34c6-a8c4-410c-a9eb-cc991b87221c")
 		(sheetname "MCU")
-		(sheetfile "mcu.kicad_sch")
+		(sheetfile "microcontroleur.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.107836 -0.36)
@@ -7583,7 +7583,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/0ab82e09-61b1-433a-bc22-62c7549b6c9e/74963d71-8a06-4d5a-bfc2-e3af38a72d10")
 		(sheetname "USB + Power Supply")
-		(sheetfile "usb_power_supply.kicad_sch")
+		(sheetfile "alimentation-usb.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.107836 0.36)
@@ -7793,7 +7793,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/0ab82e09-61b1-433a-bc22-62c7549b6c9e/ab1e791a-1508-4e2e-8222-40830f36af7b")
 		(sheetname "USB + Power Supply")
-		(sheetfile "usb_power_supply.kicad_sch")
+		(sheetfile "alimentation-usb.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.107836 -0.36)
@@ -8003,7 +8003,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/c01c0ed9-a3b1-45e9-a6fb-363d64472082/051189b6-1e6f-4be4-9e97-d20bc9d4780b")
 		(sheetname "MCU")
-		(sheetfile "mcu.kicad_sch")
+		(sheetfile "microcontroleur.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.107836 -0.36)
@@ -8213,7 +8213,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/0ab82e09-61b1-433a-bc22-62c7549b6c9e/c525fea2-28c9-49cd-aa67-7d4d4e923fe3")
 		(sheetname "USB + Power Supply")
-		(sheetfile "usb_power_supply.kicad_sch")
+		(sheetfile "alimentation-usb.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.153641 0.38)
@@ -8356,7 +8356,7 @@
 			)
 		)
 	)
-	(footprint "pcb-enregistreur-temperature-iot:D_SOD-523_non-pol"
+	(footprint "enregistreur-temperature-iot:D_SOD-523_non-pol"
 		(layer "F.Cu")
 		(uuid "b31a4929-ac9c-448b-a16e-0644511226c1")
 		(at 141.05 98.05 -90)
@@ -8384,7 +8384,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pcb-enregistreur-temperature-iot:D_SOD-523_non-pol"
+		(property "Footprint" "enregistreur-temperature-iot:D_SOD-523_non-pol"
 			(at 0 0 -90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8423,7 +8423,7 @@
 		(property ki_fp_filters "D*SOD?923*")
 		(path "/0ab82e09-61b1-433a-bc22-62c7549b6c9e/45024a64-dad8-490c-a891-71e34a379aef")
 		(sheetname "USB + Power Supply")
-		(sheetfile "usb_power_supply.kicad_sch")
+		(sheetfile "alimentation-usb.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 1.24 0.6)
@@ -8654,7 +8654,7 @@
 		)
 		(path "/c01c0ed9-a3b1-45e9-a6fb-363d64472082/08d76991-cad4-4a12-9764-1fdaa4cba31d")
 		(sheetname "MCU")
-		(sheetfile "mcu.kicad_sch")
+		(sheetfile "microcontroleur.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 9 6.75)
@@ -9053,7 +9053,7 @@
 			)
 		)
 	)
-	(footprint "pcb-enregistreur-temperature-iot:D_SOD-523_non-pol"
+	(footprint "enregistreur-temperature-iot:D_SOD-523_non-pol"
 		(layer "F.Cu")
 		(uuid "befec5b9-ed69-43ea-970d-0a0ca1a7a20d")
 		(at 156.5 106.7 180)
@@ -9081,7 +9081,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pcb-enregistreur-temperature-iot:D_SOD-523_non-pol"
+		(property "Footprint" "enregistreur-temperature-iot:D_SOD-523_non-pol"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9120,7 +9120,7 @@
 		(property ki_fp_filters "D*SOD?923*")
 		(path "/0ab82e09-61b1-433a-bc22-62c7549b6c9e/6471682e-0a5f-456d-a287-c91f0fdd91b4")
 		(sheetname "USB + Power Supply")
-		(sheetfile "usb_power_supply.kicad_sch")
+		(sheetfile "alimentation-usb.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 1.24 0.6)
@@ -9352,7 +9352,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/0ab82e09-61b1-433a-bc22-62c7549b6c9e/0619950d-e360-413b-8def-2e60cdad6ffa")
 		(sheetname "USB + Power Supply")
-		(sheetfile "usb_power_supply.kicad_sch")
+		(sheetfile "alimentation-usb.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.153641 -0.38)
@@ -9495,7 +9495,7 @@
 			)
 		)
 	)
-	(footprint "pcb-enregistreur-temperature-iot:D_SOD-523_non-pol"
+	(footprint "enregistreur-temperature-iot:D_SOD-523_non-pol"
 		(layer "F.Cu")
 		(uuid "d0dc5ad1-ff4c-4352-9ed3-f7b3499e5421")
 		(at 141.05 100.75 90)
@@ -9523,7 +9523,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pcb-enregistreur-temperature-iot:D_SOD-523_non-pol"
+		(property "Footprint" "enregistreur-temperature-iot:D_SOD-523_non-pol"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9562,7 +9562,7 @@
 		(property ki_fp_filters "D*SOD?923*")
 		(path "/0ab82e09-61b1-433a-bc22-62c7549b6c9e/1efc1d7a-a67a-4c3a-b3b0-fa206ee26b0f")
 		(sheetname "USB + Power Supply")
-		(sheetfile "usb_power_supply.kicad_sch")
+		(sheetfile "alimentation-usb.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 1.24 -0.6)
@@ -9794,7 +9794,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/0ab82e09-61b1-433a-bc22-62c7549b6c9e/f24198eb-7282-4321-8fe0-09d57add05b9")
 		(sheetname "USB + Power Supply")
-		(sheetfile "usb_power_supply.kicad_sch")
+		(sheetfile "alimentation-usb.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.107836 0.36)
@@ -10004,7 +10004,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/0ab82e09-61b1-433a-bc22-62c7549b6c9e/594a6b12-9871-49f3-a15b-b51ced04d70c")
 		(sheetname "USB + Power Supply")
-		(sheetfile "usb_power_supply.kicad_sch")
+		(sheetfile "alimentation-usb.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.107836 0.36)
@@ -10214,7 +10214,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/c01c0ed9-a3b1-45e9-a6fb-363d64472082/a619d703-6486-4319-b927-3787c2fc813a")
 		(sheetname "MCU")
-		(sheetfile "mcu.kicad_sch")
+		(sheetfile "microcontroleur.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.153641 -0.38)
@@ -10424,7 +10424,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/0ab82e09-61b1-433a-bc22-62c7549b6c9e/0584c7a0-b826-46be-921a-09f3cbdd8b7c")
 		(sheetname "USB + Power Supply")
-		(sheetfile "usb_power_supply.kicad_sch")
+		(sheetfile "alimentation-usb.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0.8 -0.735)
@@ -10589,7 +10589,7 @@
 			)
 		)
 	)
-	(footprint "pcb-enregistreur-temperature-iot:HOOYA_USB_306F"
+	(footprint "enregistreur-temperature-iot:HOOYA_USB_306F"
 		(layer "F.Cu")
 		(uuid "e927e448-007a-4fb1-9478-d27de8fbc175")
 		(at 153.8375 102.615 90)
@@ -10617,7 +10617,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pcb-enregistreur-temperature-iot:HOOYA_USB_306F"
+		(property "Footprint" "enregistreur-temperature-iot:HOOYA_USB_306F"
 			(at 3.05 20.05 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10658,7 +10658,7 @@
 		)
 		(path "/0ab82e09-61b1-433a-bc22-62c7549b6c9e/03e2c9c3-178d-46ce-bdf1-3ecc2d7f731e")
 		(sheetname "USB + Power Supply")
-		(sheetfile "usb_power_supply.kicad_sch")
+		(sheetfile "alimentation-usb.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 8.48 -1.7)
@@ -11088,7 +11088,7 @@
 			(pintype "passive")
 			(uuid "e229e120-d0fe-4de5-bc49-3e3c7569d2dd")
 		)
-		(model "${KIPRJMOD}/lib/pcb-enregistreur-temperature-iot.pretty/USB-306F.wrl"
+		(model "${KIPRJMOD}/lib/enregistreur-temperature-iot.pretty/USB-306F.wrl"
 			(offset
 				(xyz 1.4 -2.1 -2.5)
 			)
@@ -11169,7 +11169,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/879db723-726a-4cd9-862c-df8e3f174696")
 		(sheetname "Racine")
-		(sheetfile "pcb-enregistreur-temperature-iot.kicad_sch")
+		(sheetfile "enregistreur-temperature-iot.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(fp_circle
 			(center 0 0)
@@ -11212,7 +11212,7 @@
 			(uuid "01b6528e-ec70-4ca2-a9d3-c705e92b6b91")
 		)
 	)
-	(footprint "pcb-enregistreur-temperature-iot:SHOUHAN_TF_CARD_H1.8"
+	(footprint "enregistreur-temperature-iot:SHOUHAN_TF_CARD_H1.8"
 		(layer "F.Cu")
 		(uuid "ee53ded9-cda3-4deb-a63d-be157753ef36")
 		(at 134.15 80 180)
@@ -11240,7 +11240,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pcb-enregistreur-temperature-iot:SHOUHAN_TF_CARD_H1.8"
+		(property "Footprint" "enregistreur-temperature-iot:SHOUHAN_TF_CARD_H1.8"
 			(at -0.2 6.9 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11281,7 +11281,7 @@
 		)
 		(path "/dab7cd41-1874-4413-9892-b5d7fb28604f/fd244eff-7e48-4ce8-9d38-0c98c9e87297")
 		(sheetname "SD + Sensor")
-		(sheetfile "sd_sensor.kicad_sch")
+		(sheetfile "capteur-stockage.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 7.3 1.1)
@@ -11534,7 +11534,7 @@
 			(solder_paste_margin -0.05)
 			(uuid "4233b62f-db3c-433f-b1ba-6a2fff28ebc5")
 		)
-		(model "${KIPRJMOD}/lib/pcb-enregistreur-temperature-iot.pretty/TF-CARD-H1.8.wrl"
+		(model "${KIPRJMOD}/lib/enregistreur-temperature-iot.pretty/TF-CARD-H1.8.wrl"
 			(offset
 				(xyz -3.5 3.7 -2.5)
 			)
@@ -11613,7 +11613,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/0ab82e09-61b1-433a-bc22-62c7549b6c9e/e239c7d8-674a-4c16-8ac5-ca7f472053f8")
 		(sheetname "USB + Power Supply")
-		(sheetfile "usb_power_supply.kicad_sch")
+		(sheetfile "alimentation-usb.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.33 -1.33)
@@ -11866,7 +11866,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/0ab82e09-61b1-433a-bc22-62c7549b6c9e/09fd58f3-79dc-42a0-be5e-dd368b04e9d5")
 		(sheetname "USB + Power Supply")
-		(sheetfile "usb_power_supply.kicad_sch")
+		(sheetfile "alimentation-usb.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.107836 0.36)
@@ -12081,7 +12081,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/0ab82e09-61b1-433a-bc22-62c7549b6c9e/d5a6816c-31dc-411c-83ec-e47ee290b48b")
 		(sheetname "USB + Power Supply")
-		(sheetfile "usb_power_supply.kicad_sch")
+		(sheetfile "alimentation-usb.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -12199,7 +12199,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/0ab82e09-61b1-433a-bc22-62c7549b6c9e/4eff094c-fd3a-4075-a422-f107006fcd4b")
 		(sheetname "USB + Power Supply")
-		(sheetfile "usb_power_supply.kicad_sch")
+		(sheetfile "alimentation-usb.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -12317,7 +12317,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/c01c0ed9-a3b1-45e9-a6fb-363d64472082/128d2e5a-b2ca-4ef5-9513-e1825219d99f")
 		(sheetname "MCU")
-		(sheetfile "mcu.kicad_sch")
+		(sheetfile "microcontroleur.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -12435,7 +12435,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/c01c0ed9-a3b1-45e9-a6fb-363d64472082/2bf14024-25d4-4e7f-aca5-24996f64850b")
 		(sheetname "MCU")
-		(sheetfile "mcu.kicad_sch")
+		(sheetfile "microcontroleur.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -12553,7 +12553,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/dab7cd41-1874-4413-9892-b5d7fb28604f/5e1f73a0-0168-448d-8d1e-d9afc13833a4")
 		(sheetname "SD + Sensor")
-		(sheetfile "sd_sensor.kicad_sch")
+		(sheetfile "capteur-stockage.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -12671,7 +12671,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/0ab82e09-61b1-433a-bc22-62c7549b6c9e/be35a8fb-9eba-47a7-b6a8-d3cf179a6c97")
 		(sheetname "USB + Power Supply")
-		(sheetfile "usb_power_supply.kicad_sch")
+		(sheetfile "alimentation-usb.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -12789,7 +12789,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/dab7cd41-1874-4413-9892-b5d7fb28604f/911e4a22-109c-4a6c-8b79-6eee4980c142")
 		(sheetname "SD + Sensor")
-		(sheetfile "sd_sensor.kicad_sch")
+		(sheetfile "capteur-stockage.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -12907,7 +12907,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/dab7cd41-1874-4413-9892-b5d7fb28604f/fca493c4-bb90-4cbb-b385-e3d66b14cb1f")
 		(sheetname "SD + Sensor")
-		(sheetfile "sd_sensor.kicad_sch")
+		(sheetfile "capteur-stockage.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -13025,7 +13025,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/0ab82e09-61b1-433a-bc22-62c7549b6c9e/89ac760f-29bf-4e2a-888d-78258d8c32f6")
 		(sheetname "USB + Power Supply")
-		(sheetfile "usb_power_supply.kicad_sch")
+		(sheetfile "alimentation-usb.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -13143,7 +13143,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/c01c0ed9-a3b1-45e9-a6fb-363d64472082/d0773a0c-2c2c-4649-bb1a-4fae6a8dcb1b")
 		(sheetname "MCU")
-		(sheetfile "mcu.kicad_sch")
+		(sheetfile "microcontroleur.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -13261,7 +13261,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/dab7cd41-1874-4413-9892-b5d7fb28604f/d497132e-88bc-4481-b6b3-70527638d3c4")
 		(sheetname "SD + Sensor")
-		(sheetfile "sd_sensor.kicad_sch")
+		(sheetfile "capteur-stockage.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -13379,7 +13379,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/dab7cd41-1874-4413-9892-b5d7fb28604f/898922b7-e72d-4334-9175-d8385321b6e2")
 		(sheetname "SD + Sensor")
-		(sheetfile "sd_sensor.kicad_sch")
+		(sheetfile "capteur-stockage.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -13497,7 +13497,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/0ab82e09-61b1-433a-bc22-62c7549b6c9e/ac286cc6-6a76-494e-af2a-f81b422ea1d2")
 		(sheetname "USB + Power Supply")
-		(sheetfile "usb_power_supply.kicad_sch")
+		(sheetfile "alimentation-usb.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -13615,7 +13615,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/c01c0ed9-a3b1-45e9-a6fb-363d64472082/8ce0e42c-8ccb-4e10-8205-3f71675c1ac8")
 		(sheetname "MCU")
-		(sheetfile "mcu.kicad_sch")
+		(sheetfile "microcontroleur.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -13733,7 +13733,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/dab7cd41-1874-4413-9892-b5d7fb28604f/c4176049-b942-4523-809b-78c9f8202e3b")
 		(sheetname "SD + Sensor")
-		(sheetfile "sd_sensor.kicad_sch")
+		(sheetfile "capteur-stockage.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -13851,7 +13851,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/dab7cd41-1874-4413-9892-b5d7fb28604f/0c5d8e1f-6b0f-44ec-ae49-2c4ba2a3e607")
 		(sheetname "SD + Sensor")
-		(sheetfile "sd_sensor.kicad_sch")
+		(sheetfile "capteur-stockage.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -13969,7 +13969,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/c01c0ed9-a3b1-45e9-a6fb-363d64472082/f2eb5417-64e8-4bf5-a364-315478210957")
 		(sheetname "MCU")
-		(sheetfile "mcu.kicad_sch")
+		(sheetfile "microcontroleur.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -14087,7 +14087,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/0ab82e09-61b1-433a-bc22-62c7549b6c9e/ff7d0e08-02c5-4149-b01e-c0b5bd458092")
 		(sheetname "USB + Power Supply")
-		(sheetfile "usb_power_supply.kicad_sch")
+		(sheetfile "alimentation-usb.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -14205,7 +14205,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/0ab82e09-61b1-433a-bc22-62c7549b6c9e/45b4651e-1be0-4847-ba78-89c008a2e579")
 		(sheetname "USB + Power Supply")
-		(sheetfile "usb_power_supply.kicad_sch")
+		(sheetfile "alimentation-usb.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)

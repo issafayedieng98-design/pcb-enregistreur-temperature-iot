@@ -22,7 +22,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pcb-enregistreur-temperature-iot:HOOYA_USB_306F"
+		(property "Footprint" "enregistreur-temperature-iot:HOOYA_USB_306F"
 			(at -0.254 -37.338 0)
 			(effects
 				(font
@@ -904,7 +904,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pcb-enregistreur-temperature-iot:D_SOD-523_non-pol"
+		(property "Footprint" "enregistreur-temperature-iot:D_SOD-523_non-pol"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1191,7 +1191,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pcb-enregistreur-temperature-iot:SHOUHAN_TF_CARD_H1.8"
+		(property "Footprint" "enregistreur-temperature-iot:SHOUHAN_TF_CARD_H1.8"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1592,7 +1592,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pcb-enregistreur-temperature-iot:TE_FSM4JSMATR"
+		(property "Footprint" "enregistreur-temperature-iot:TE_FSM4JSMATR"
 			(at 0 7.62 0)
 			(effects
 				(font

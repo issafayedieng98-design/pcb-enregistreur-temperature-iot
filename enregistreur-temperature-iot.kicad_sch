@@ -200,7 +200,7 @@
 			)
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614"
 					(reference "H104")
 					(unit 1)
@@ -265,7 +265,7 @@
 			)
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614"
 					(reference "H103")
 					(unit 1)
@@ -330,7 +330,7 @@
 			)
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614"
 					(reference "H102")
 					(unit 1)
@@ -395,7 +395,7 @@
 			)
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614"
 					(reference "H101")
 					(unit 1)
@@ -424,7 +424,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "usb_power_supply.kicad_sch"
+		(property "Sheetfile" "alimentation-usb.kicad_sch"
 			(at 48.26 113.6146 0)
 			(effects
 				(font
@@ -464,7 +464,7 @@
 			(uuid "cb4635c9-3fa6-4c26-a874-72e64a43295c")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614"
 					(page "2")
 				)
@@ -492,7 +492,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "mcu.kicad_sch"
+		(property "Sheetfile" "microcontroleur.kicad_sch"
 			(at 107.95 113.6146 0)
 			(effects
 				(font
@@ -552,7 +552,7 @@
 			(uuid "88720b7e-bfa2-464e-a3ad-adf2066630ff")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614"
 					(page "3")
 				)
@@ -580,7 +580,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "sd_sensor.kicad_sch"
+		(property "Sheetfile" "capteur-stockage.kicad_sch"
 			(at 170.18 113.6146 0)
 			(effects
 				(font
@@ -610,7 +610,7 @@
 			(uuid "934e499d-d565-4ff1-9536-e0f0e3338d96")
 		)
 		(instances
-			(project "pcb-enregistreur-temperature-iot"
+			(project "enregistreur-temperature-iot"
 				(path "/46f6f3f4-3d30-4d83-91be-742ee6806614"
 					(page "4")
 				)
